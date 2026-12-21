@@ -2,7 +2,7 @@ import React from 'react';
 import { Heart } from 'lucide-react';
 import { useI18n } from '../i18n';
 
-const PORTFOLIO_URL = 'https://anna-dev-teal.vercel.app/';
+const PORTFOLIO_URL = 'https://anna-dev.vercel.app/';
 
 const FOOTER_LINKS = [
   { id: 'home', labelKey: 'footer.catalog' },
